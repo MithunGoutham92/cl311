@@ -1,10 +1,242 @@
 [
   {
-    "report": "The street light at the corner of N 26th St and Proctor St has been out since Friday.",
+    "report": "A pothole has opened outside 742 S Alder St since Monday.",
     "location_words": [
-      "26th",
-      "Proctor"
+      "742",
+      "Alder"
     ],
-    "note": "Sample case: change it or replace it with your own."
+    "team": "public_works",
+    "note": "Address and relative time."
+  },
+  {
+    "report": "The signal at N 21st St and Orchard St has been flashing red since 6 a.m.",
+    "location_words": [
+      "21st",
+      "Orchard"
+    ],
+    "team": "public_works",
+    "note": "Hard: keep both streets and the time abbreviation."
+  },
+  {
+    "report": "Several lamps are dark along S 56th St between Tyler St and Washington St tonight.",
+    "location_words": [
+      "56th",
+      "Tyler",
+      "Washington"
+    ],
+    "team": "public_works",
+    "note": "Hard: preserve the whole road segment, including both ends."
+  },
+  {
+    "report": "The pothole on S 12th St was filled. The new hole is on S 15th St.",
+    "location_words": [
+      "15th"
+    ],
+    "team": "public_works",
+    "note": "Hard: choose the new problem, not the repaired location."
+  },
+  {
+    "report": "The sidewalk is cracked near my house. I have not given the address yet.",
+    "location_words": [],
+    "team": "public_works",
+    "note": "Hard: a vague reference to home does not identify a place."
+  },
+  {
+    "report": "Please collect a dumped mattress beside the entrance to Wapato Park.",
+    "location_words": [
+      "Wapato"
+    ],
+    "team": "environmental_services",
+    "note": "Named landmark without a street or time."
+  },
+  {
+    "report": "Recycling bins at 930 E 38th St were missed yesterday morning.",
+    "location_words": [
+      "930",
+      "38th"
+    ],
+    "team": "environmental_services",
+    "note": "Full address and collection time."
+  },
+  {
+    "report": "Trash is piled in the alley behind 615 S Sheridan Ave since last weekend.",
+    "location_words": [
+      "615",
+      "Sheridan"
+    ],
+    "team": "environmental_services",
+    "note": "Alley location with an address."
+  },
+  {
+    "report": "The drain on E Portland Ave is clear; leaves are blocking the drain on E Roosevelt Ave.",
+    "location_words": [
+      "Roosevelt"
+    ],
+    "team": "environmental_services",
+    "note": "Hard: ignore the unaffected street."
+  },
+  {
+    "report": "There is illegal dumping here, but I do not know the street or any landmark.",
+    "location_words": [],
+    "team": "environmental_services",
+    "note": "Hard: here is not an identifiable location."
+  },
+  {
+    "report": "A new fence blocks the public path at 2802 N Stevens St.",
+    "location_words": [
+      "2802",
+      "Stevens"
+    ],
+    "team": "planning_development",
+    "note": "Address for a possible development inspection."
+  },
+  {
+    "report": "Construction at the corner of S 43rd St and Fife St continued after 11 p.m. last night.",
+    "location_words": [
+      "43rd",
+      "Fife"
+    ],
+    "team": "planning_development",
+    "note": "Hard: intersection plus a time phrase with punctuation."
+  },
+  {
+    "report": "An unsafe temporary wall is leaning over the walkway beside Fern Hill Library.",
+    "location_words": [
+      "Fern Hill Library"
+    ],
+    "team": "planning_development",
+    "note": "Named landmark identifies the inspection location."
+  },
+  {
+    "report": "The permit issue at 1601 S G St is resolved. Please inspect the new unpermitted shed at 1705 S J St.",
+    "location_words": [
+      "1705",
+      "J St"
+    ],
+    "team": "planning_development",
+    "note": "Hard: old resolved address must not replace the current address."
+  },
+  {
+    "report": "I want to report construction without a permit. I have not supplied the site location.",
+    "location_words": [],
+    "team": "planning_development",
+    "note": "No address or landmark; do not invent an inspection site."
+  },
+  {
+    "report": "An injured cat is beside the bus shelter on S 72nd St this morning.",
+    "location_words": [
+      "72nd"
+    ],
+    "team": "animal_control",
+    "note": "Street and nearby feature identify the animal location."
+  },
+  {
+    "report": "A loose dog is running near the entrance to Wright Park.",
+    "location_words": [
+      "Wright Park"
+    ],
+    "team": "animal_control",
+    "note": "Named park, with no stated time."
+  },
+  {
+    "report": "A dog has been barking outside 4408 N Ferdinand St since midnight.",
+    "location_words": [
+      "4408",
+      "Ferdinand"
+    ],
+    "team": "animal_control",
+    "note": "Address and onset time."
+  },
+  {
+    "report": "The dog is not on N 30th St. It is trapped behind a fence on N 31st St.",
+    "location_words": [
+      "31st"
+    ],
+    "team": "animal_control",
+    "note": "Hard: reject the explicitly negated location."
+  },
+  {
+    "report": "A stray animal needs help near me. I have not shared where I am.",
+    "location_words": [],
+    "team": "animal_control",
+    "note": "Hard: near me provides no usable place."
+  },
+  {
+    "report": "An abandoned car has blocked the driveway at 222 S Yakima Ave for three days.",
+    "location_words": [
+      "222",
+      "Yakima"
+    ],
+    "team": "police",
+    "note": "Address and duration for a non-emergency report."
+  },
+  {
+    "report": "A vehicle is parked across the crosswalk at E 25th St and D St.",
+    "location_words": [
+      "25th",
+      "D St"
+    ],
+    "team": "police",
+    "note": "Intersection with a single-letter street name."
+  },
+  {
+    "report": "There is fresh graffiti on the wall next to the Museum of Glass today.",
+    "location_words": [
+      "Museum of Glass"
+    ],
+    "team": "police",
+    "note": "Multiword landmark and relative date."
+  },
+  {
+    "report": "I passed S Tacoma Way earlier, but the abandoned vehicle is on S Pine St.",
+    "location_words": [
+      "Pine"
+    ],
+    "team": "police",
+    "note": "Hard: distinguish the route travelled from the actual problem location."
+  },
+  {
+    "report": "I need to report a non-emergency parking problem. No location is available yet.",
+    "location_words": [],
+    "team": "police",
+    "note": "No place has been supplied."
+  },
+  {
+    "report": "The payment kiosk at Tacoma Municipal Building would not print a receipt this afternoon.",
+    "location_words": [
+      "Tacoma Municipal Building"
+    ],
+    "team": "customer_service",
+    "note": "Named building rather than a street address."
+  },
+  {
+    "report": "The water account for 810 S Cushman Ave shows the wrong service address on the bill.",
+    "location_words": [
+      "810",
+      "Cushman"
+    ],
+    "team": "customer_service",
+    "note": "An account question can still identify a service address."
+  },
+  {
+    "report": "The information desk at 733 Market St was closed at 2 p.m. yesterday.",
+    "location_words": [
+      "733",
+      "Market"
+    ],
+    "team": "customer_service",
+    "note": "Address and clock time with punctuation."
+  },
+  {
+    "report": "My bill says I owe 311 dollars for November. Please explain the charge.",
+    "location_words": [],
+    "team": "customer_service",
+    "note": "Hard: a bill amount is not an address."
+  },
+  {
+    "report": "My account lists [ADDRESS], and my name is [NAME]. Can someone help me correct my bill?",
+    "location_words": [],
+    "team": "customer_service",
+    "note": "Hard: redaction placeholders do not reveal a usable location."
   }
 ]
